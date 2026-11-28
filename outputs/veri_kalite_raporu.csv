@@ -1,0 +1,16 @@
+﻿kontrol,sonuc,karar
+Boyut ve tipler,"19735 satır, 29 kolon; date dışındaki 28 kolon sayısal",Tip dönüşümü gerekmiyor; date → datetime
+Tarih aralığı,2016-01-11 17:00:00 – 2016-05-27 18:00:00 (138 takvim günü),İlk ve son gün kısmi; 3. bölümde kapsama ile değerlendirilecek
+Yinelenen zaman damgası,"0 tekrar, 0 aynı satır",İşlem gerekmiyor
+Zaman boşlukları,0 atlanmış damga; tüm aralıklar 10 dk,Izgara tam; yaz saati geçişinde (27.03) boşluk/tekrar yok → zaman damgaları tek bir sabit saat diliminde
+Eksik değer (alan bazında),0 eksik hücre,İmputasyon gerekmiyor
+Eksik değer (zaman bazında),Hiçbir ayda eksik hücre yok,İşlem gerekmiyor
+Sözleşme aralıkları,0 aralık dışı değer,Tüm değerler fiziksel sınırlar içinde (ancak bkz. 2.6 RH_6 sensör sorunu)
+Enerji: sıfır/negatif,0 kayıt (min 10 Wh),İşlem gerekmiyor
+Enerji: yüksek değerler,max 1080 Wh/10 dk (≈6.5 kW); Q3+3×IQR üstü 7.8%,Fiziksel olarak mümkün (konutta birkaç kW) → SİLİNMEDİ; günlük toplamda yüksek tüketimli gün olarak incelenecek
+Enerji: takılı sayaç,en uzun sabit seri 110 dk,Takılma belirtisi yok
+Enerji: tek noktalık sıçrama,0 kayıt,Sıçramalar ardışık kayıtlara yayılıyor; gerçek kullanım olarak kabul edildi
+İç/dış sıcaklık aralıkları,İç 14.9–29.9 °C; dış T_out -5.0–26.1 °C; T6–T_out korelasyonu 0.975,Tutarlı; işlem gerekmiyor
+Nem aralıkları ve RH_6 sensörü,"Mart başından itibaren istasyondan kopuyor; RH_6 < %5: 1949 kayıt (9.9%), 41 gün (Nisan–Mayıs); aynı anda RH_out ort. %52","Sensör hatası kabul edildi → RH_6 modelden ÇIKARILDI, dış nem için RH_out kullanılacak"
+Çiy noktası tutarlılığı,0 ihlal,Tutarlı
+Hava istasyonu çözünürlüğü,Saatlikten enterpole; Visibility değerinin tam 40 km olduğu kayıt oranı %37 (raporlama tavanı),"Günlük ortalamada kullanılabilir; Visibility'nin bilgi değeri sınırlı, yorumda dikkatli olunacak"
