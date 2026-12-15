@@ -1,0 +1,33 @@
+﻿ozellik,grup,kaynak_kolon,formul,birim,tahmin_aninda_mevcut,kullanim
+daily_energy_kwh,Hedef,Appliances,"Σ Appliances (D günü, 144 kayıt) / 1000",kWh,Hayır – tahmin edilen değer,Hedef (y)
+haftanin_gunu,Takvim,date,D'nin haftanın günü (0=Pzt … 6=Paz),kategori,Evet – takvimden önceden bilinir,Ana model
+hafta_sonu,Takvim,date,1 eğer haftanin_gunu ≥ 5,0/1,Evet – takvimden önceden bilinir,Ana model
+ay,Takvim,date,D'nin ayı (1–5),kategori,Evet – takvimden önceden bilinir,Ana model
+tatil,Takvim,date + holidays.Belgium(2016),1 eğer D Belçika resmî tatili,0/1,Evet – takvimden önceden bilinir,Ana model
+lag_1,Geçmiş tüketim,Appliances,y(D−1),kWh,Evet – yalnızca D−1 ve öncesi,Ana model
+lag_7,Geçmiş tüketim,Appliances,y(D−7),kWh,Evet – yalnızca D−1 ve öncesi,Ana model
+ort_3,Geçmiş tüketim,Appliances,ortalama y(D−3 … D−1),kWh,Evet – yalnızca D−1 ve öncesi,Ana model
+ort_7,Geçmiş tüketim,Appliances,ortalama y(D−7 … D−1),kWh,Evet – yalnızca D−1 ve öncesi,Ana model
+std_7,Geçmiş tüketim,Appliances,standart sapma y(D−7 … D−1),kWh,Evet – yalnızca D−1 ve öncesi,Ana model
+max_7,Geçmiş tüketim,Appliances,maksimum y(D−7 … D−1),kWh,Evet – yalnızca D−1 ve öncesi,Ana model
+T_out_ort_dun,Hava,T_out,D−1 günü ortalama dış sıcaklık,°C,Evet – yalnızca D−1 ve öncesi,Ana model
+T_out_min_dun,Hava,T_out,D−1 günü en düşük dış sıcaklık,°C,Evet – yalnızca D−1 ve öncesi,Ana model
+T_out_max_dun,Hava,T_out,D−1 günü en yüksek dış sıcaklık,°C,Evet – yalnızca D−1 ve öncesi,Ana model
+T_out_aralik_dun,Hava,T_out,T_out_max − T_out_min (D−1),°C,Evet – yalnızca D−1 ve öncesi,Ana model
+RH_out_ort_dun,Hava,RH_out,D−1 günü ortalama dış nem,%,Evet – yalnızca D−1 ve öncesi,Ana model
+RH_out_std_dun,Hava,RH_out,D−1 günü dış nemin standart sapması (değişkenlik),%,Evet – yalnızca D−1 ve öncesi,Ana model
+Windspeed_ort_dun,Hava,Windspeed,D−1 günü ortalama rüzgâr hızı,m/s,Evet – yalnızca D−1 ve öncesi,Ana model
+Press_ort_dun,Hava,Press_mm_hg,D−1 günü ortalama basınç,mm Hg,Evet – yalnızca D−1 ve öncesi,Ana model
+ic_dis_fark_dun,Türetilmiş (fiziksel),"T1–T5, T7–T9, T_out","ort(iç sıcaklıklar) − ort(T_out), D−1",°C,Evet – yalnızca D−1 ve öncesi,Ana model
+lights_kwh_dun,Operasyon,lights,Σ lights (D−1) / 1000,kWh,Evet – yalnızca D−1 ve öncesi,Ana model
+HDD_dun,Türetilmiş (fiziksel),T_out,"max(0, 18 − T_out_ort), D−1 (ısıtma derece-gün)",°C·gün,Evet – yalnızca D−1 ve öncesi,Ana model
+T_out_ort_aynigun,Üst sınır senaryosu,T_out,D günü ortalama dış sıcaklık,°C,HAYIR – D gününün gerçekleşen havası (sızıntılı),Sadece üst sınır deneyi
+T_out_min_aynigun,Üst sınır senaryosu,T_out,D günü en düşük dış sıcaklık,°C,HAYIR – D gününün gerçekleşen havası (sızıntılı),Sadece üst sınır deneyi
+T_out_max_aynigun,Üst sınır senaryosu,T_out,D günü en yüksek dış sıcaklık,°C,HAYIR – D gününün gerçekleşen havası (sızıntılı),Sadece üst sınır deneyi
+T_out_aralik_aynigun,Üst sınır senaryosu,T_out,T_out_max − T_out_min (D),°C,HAYIR – D gününün gerçekleşen havası (sızıntılı),Sadece üst sınır deneyi
+RH_out_ort_aynigun,Üst sınır senaryosu,RH_out,D günü ortalama dış nem,%,HAYIR – D gününün gerçekleşen havası (sızıntılı),Sadece üst sınır deneyi
+RH_out_std_aynigun,Üst sınır senaryosu,RH_out,D günü dış nemin standart sapması (değişkenlik),%,HAYIR – D gününün gerçekleşen havası (sızıntılı),Sadece üst sınır deneyi
+Windspeed_ort_aynigun,Üst sınır senaryosu,Windspeed,D günü ortalama rüzgâr hızı,m/s,HAYIR – D gününün gerçekleşen havası (sızıntılı),Sadece üst sınır deneyi
+Press_ort_aynigun,Üst sınır senaryosu,Press_mm_hg,D günü ortalama basınç,mm Hg,HAYIR – D gününün gerçekleşen havası (sızıntılı),Sadece üst sınır deneyi
+ic_dis_fark_aynigun,Üst sınır senaryosu,"T1–T5, T7–T9, T_out","ort(iç sıcaklıklar) − ort(T_out), D",°C,HAYIR – D gününün gerçekleşen havası (sızıntılı),Sadece üst sınır deneyi
+HDD_aynigun,Üst sınır senaryosu,T_out,"max(0, 18 − T_out_ort), D (ısıtma derece-gün)",°C·gün,HAYIR – D gününün gerçekleşen havası (sızıntılı),Sadece üst sınır deneyi
