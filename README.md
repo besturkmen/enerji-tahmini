@@ -8,6 +8,10 @@ Sistem otomatik ekipman kontrolü yapmaz ve nihai işletme kararı vermez. Çık
 
 📄 **Proje raporu:** [RAPOR.md](RAPOR.md) *(hazırlanıyor)*
 
+## Yapay zekâ kullanımı
+
+Kod ve analizde Claude (Anthropic'in yapay zekâ asistanı) ile birlikte çalışılmıştır; tüm kararlar ve yorumlar tarafımdan incelenmiştir.
+
 ## Veri kaynağı
 
 | Alan | Bilgi |
