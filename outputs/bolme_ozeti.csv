@@ -1,0 +1,4 @@
+﻿donem,gun_sayisi,oran_%,baslangic,bitis,ort_kwh,medyan_kwh,std_kwh,min_kwh,max_kwh,hafta_sonu_gun,tatil_gun,ort_T_out_dun
+Eğitim,90,69.8,2016-01-19,2016-04-17,14.04,13.35,4.49,5.4,27.15,26,2,5.9
+Doğrulama,19,14.7,2016-04-18,2016-05-06,13.25,11.78,3.74,10.04,24.57,4,2,7.8
+Test,20,15.5,2016-05-07,2016-05-26,13.68,12.16,4.47,9.32,24.28,6,2,14.4
