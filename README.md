@@ -1,12 +1,24 @@
 # Akıllı Ofis Enerji Planlama ve Tüketim Tahmin Sistemi
 
-> **Durum:** Taslak — proje geliştirme aşamasındadır.
+> **Durum:** Tamamlandı. Rapor ve notebook teslime hazırdır.
 
 Geçmiş ölçümlerden yararlanarak **ertesi günün elektrik tüketimini (kWh)** tahmin eden ve tahmin sonuçlarını teknik ve operasyonel açıdan açıklayan bir analiz çalışması.
 
 Sistem otomatik ekipman kontrolü yapmaz ve nihai işletme kararı vermez. Çıktı, tesis yöneticisinin ertesi güne hazırlanmasını destekleyen analitik bir tahmin raporudur.
 
-📄 **Proje raporu:** [RAPOR.md](RAPOR.md) *(hazırlanıyor)*
+📄 **Proje raporu:** [RAPOR.md](RAPOR.md): 14 bölüm, agent geçiş planı ve ekler (çalıştırma talimatı, veri sözlüğü, deney tablosu, tarih aralıkları, paket sürümleri)
+📓 **Analiz:** [notebooks/enerji_tahmini.ipynb](notebooks/enerji_tahmini.ipynb)
+
+## Kısaca sonuçlar
+
+| | |
+|---|---|
+| Günlük veri | 136 geçerli gün (12.01–26.05.2016); modellemede 129 gün |
+| Bölme | Eğitim 90 / doğrulama 19 / test 20 gün (kronolojik) |
+| Seçilen model | Ridge (20 özellik, `alpha` ≈ 123); test öncesi 94 günde çoklu ölçütle seçildi |
+| Final test | MAE 3,73 kWh, RMSE 4,49 kWh, WAPE %27,3 |
+| Baseline'a göre | Dünkü tüketim kuralından %11 iyi; son 7 gün ortalamasından %13 kötü |
+| Operasyonel öneri | Ana sayı = son 7 gün ortalaması ± 5,4 kWh; model pilotta "deneysel"; veri kalitesi kapıları ve haftalık izleme |
 
 ## Yapay zekâ kullanımı
 
@@ -50,13 +62,15 @@ enerji-tahmini/
 Python 3.12 ile test edilmiştir.
 
 ```bash
-git clone <repo-linki>
+git clone https://github.com/besturkmen/enerji-tahmini.git
 cd enerji-tahmini
 python -m venv .venv
 # Windows: .venv\Scripts\activate   |   macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 jupyter nbconvert --to notebook --execute --inplace notebooks/enerji_tahmini.ipynb
 ```
+
+> **Windows notu:** `jupyter` paketinin bazı dosyaları çok derin klasörlerde durur. Repo'yu kısa bir yola klonlayın (ör. `C:\projeler\enerji-tahmini`); aksi hâlde `pip install` Windows'un 260 karakterlik yol sınırına takılabilir.
 
 Veri dosyası repoda bulunmaktadır. Elle indirmek isterseniz:
 [UCI – Appliances Energy Prediction](https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction) adresindeki zip dosyasından `energydata_complete.csv` dosyasını `data/raw/` klasörüne koyun.
